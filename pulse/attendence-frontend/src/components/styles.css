@@ -1,0 +1,62 @@
+/* Reset some default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body default styles */
+body {
+  font-family: "Roboto", Arial, sans-serif;
+  background-color: #f5f6fa;
+  color: #333;
+  line-height: 1.5;
+}
+
+/* Links */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Container utility */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+/* Centered content helper */
+.center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Basic button style override for non-MUI buttons */
+button {
+  cursor: pointer;
+}
+
+/* Footer styling */
+footer {
+  text-align: center;
+  padding: 16px 0;
+  font-size: 0.9rem;
+  color: #888;
+}
+
+/* Navbar spacing fix */
+.MuiToolbar-root {
+  padding-left: 16px !important;
+  padding-right: 16px !important;
+}
+
+/* Card hover effect for TaskCard */
+.task-card {
+  transition: box-shadow 0.3s ease, transform 0.2s ease;
+}
+.task-card:hover {
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.1);
+  transform: translateY(-3px);
+}

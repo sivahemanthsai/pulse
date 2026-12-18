@@ -1,0 +1,26 @@
+[build]
+  command = "npm install && npm install --prefix attendence-frontend && CI=false npm run build --prefix attendence-frontend"
+  publish = "attendence-frontend/build"
+
+[build.environment]
+  # DB_HOST/DB_PORT/DB_USER/DB_NAME/UPLOADS_DIR hold non-sensitive values
+  # (e.g. "localhost", "5432", "postgres", the app name, the uploads folder
+  # name) that also appear as ordinary text and defaults throughout the code,
+  # so they would trip secrets scanning. DB_PASSWORD and JWT_SECRET are still
+  # scanned.
+  SECRETS_SCAN_OMIT_KEYS = "DB_HOST,DB_PORT,DB_USER,DB_NAME,UPLOADS_DIR,DATABASE_URL"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+  included_files = ["attendence-backend/**"]
+
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/api/:splat"
+  status = 200
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

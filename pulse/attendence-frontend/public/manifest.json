@@ -1,0 +1,30 @@
+{
+  "short_name": "PulseTask AI",
+  "name": "PulseTask AI — Smart Task & Attendance PWA",
+  "description": "Task-driven attendance tracking with AI submission analysis, predictive risk alerts, and offline PWA support.",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "logo192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "logo512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#4f46e5",
+  "background_color": "#0b1120"
+}
