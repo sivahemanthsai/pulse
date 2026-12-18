@@ -1,0 +1,6 @@
+# The app lives in the `pulse/` folder. Point Netlify's base directory there so
+# it picks up `pulse/netlify.toml` (build command, publish folder, functions and
+# redirects). Without this, Netlify builds nothing at the repository root and
+# every URL returns "Page not found".
+[build]
+  base = "pulse"
